@@ -42,7 +42,7 @@ I focus on clean architecture, performance, scalable APIs, authentication, backg
 <br/><br/>
 <img width="500" src="https://skillicons.dev/icons?i=java,html,css,nodejs,express" />
 <br/><br/>
-<img width="500" src="https://skillicons.dev/icons?i=mongodb,postgres,redux,git,github,postman" />
+<img width="500" src="https://skillicons.dev/icons?i=mongodb,postgres,redux,git,github,postman,docker" />
 
 </div>
 
